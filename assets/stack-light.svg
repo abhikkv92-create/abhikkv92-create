@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="516" viewBox="0 0 880 516" role="img" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#dbe8fa" stroke-width="0.65"/></pattern>
+<pattern id="grid-major" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M 100 0 L 0 0 0 100" fill="none" stroke="#dbe8fa" stroke-width="1"/></pattern>
+</defs>
+<rect width="880" height="516" fill="#f3f8ff"/>
+<rect width="880" height="516" fill="url(#grid)"/>
+<rect width="880" height="516" fill="url(#grid-major)" opacity="0.6"/>
+<g fill="none" stroke="#1d5fbf" stroke-width="1">
+<rect x="12" y="12" width="856" height="492" stroke-opacity="0.55"/>
+<path d="M 12 30 L 12 12 L 30 12 M 850 12 L 868 12 L 868 30 M 12 486 L 12 504 L 30 504 M 850 504 L 868 504 L 868 486" stroke-width="1.4"/>
+<path d="M 28 28 L 40 28 M 28 28 L 28 40 M 840 488 L 852 488 M 852 488 L 852 476" stroke-opacity="0.5"/>
+</g>
+<text x="28" y="46" fill="#0b1f3a" font-size="17" font-weight="700" letter-spacing="2.4">TECH STACK</text>
+<text x="852" y="46" text-anchor="end" fill="#4a6890" font-size="10" letter-spacing="1">LANGUAGES / TOOLING</text>
+<line x1="28" y1="58" x2="852" y2="58" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="28" y="72.0" width="824" height="290.0" rx="2" fill="#ffffff" stroke="#1d5fbf" stroke-opacity="0.5" stroke-width="1"/>
+<text x="48" y="96.0" fill="#4a6890" font-size="9.5" letter-spacing="1.2">LANGUAGES / REPOSITORIES USING EACH</text>
+<text x="836" y="96.0" text-anchor="end" fill="#4a6890" font-size="9" letter-spacing="0.8">TOP 8 / BY REPO COUNT</text>
+<g class="lang-row">
+<text x="48" y="131.0" fill="#0b1f3a" font-size="11" letter-spacing="0.4">CSS</text>
+<rect x="196.0" y="121.0" width="560.0" height="12" fill="none" stroke="#1d5fbf" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="196.0" y="121.0" width="560.00" height="12" fill="#663399" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="0.8"/>
+<text x="836" y="131.0" text-anchor="end" fill="#4a6890" font-size="9.5" letter-spacing="0.3">9 REPOS</text>
+</g>
+<g class="lang-row">
+<text x="48" y="161.0" fill="#0b1f3a" font-size="11" letter-spacing="0.4">JavaScript</text>
+<rect x="196.0" y="151.0" width="560.0" height="12" fill="none" stroke="#1d5fbf" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="196.0" y="151.0" width="560.00" height="12" fill="#f1e05a" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="0.8"/>
+<text x="836" y="161.0" text-anchor="end" fill="#4a6890" font-size="9.5" letter-spacing="0.3">9 REPOS</text>
+</g>
+<g class="lang-row">
+<text x="48" y="191.0" fill="#0b1f3a" font-size="11" letter-spacing="0.4">Shell</text>
+<rect x="196.0" y="181.0" width="560.0" height="12" fill="none" stroke="#1d5fbf" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="196.0" y="181.0" width="497.78" height="12" fill="#89e051" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="0.8"/>
+<text x="836" y="191.0" text-anchor="end" fill="#4a6890" font-size="9.5" letter-spacing="0.3">8 REPOS</text>
+</g>
+<g class="lang-row">
+<text x="48" y="221.0" fill="#0b1f3a" font-size="11" letter-spacing="0.4">PHP</text>
+<rect x="196.0" y="211.0" width="560.0" height="12" fill="none" stroke="#1d5fbf" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="196.0" y="211.0" width="311.11" height="12" fill="#4F5D95" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="0.8"/>
+<text x="836" y="221.0" text-anchor="end" fill="#4a6890" font-size="9.5" letter-spacing="0.3">5 REPOS</text>
+</g>
+<g class="lang-row">
+<text x="48" y="251.0" fill="#0b1f3a" font-size="11" letter-spacing="0.4">HTML</text>
+<rect x="196.0" y="241.0" width="560.0" height="12" fill="none" stroke="#1d5fbf" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="196.0" y="241.0" width="248.89" height="12" fill="#e34c26" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="0.8"/>
+<text x="836" y="251.0" text-anchor="end" fill="#4a6890" font-size="9.5" letter-spacing="0.3">4 REPOS</text>
+</g>
+<g class="lang-row">
+<text x="48" y="281.0" fill="#0b1f3a" font-size="11" letter-spacing="0.4">Python</text>
+<rect x="196.0" y="271.0" width="560.0" height="12" fill="none" stroke="#1d5fbf" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="196.0" y="271.0" width="248.89" height="12" fill="#3572A5" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="0.8"/>
+<text x="836" y="281.0" text-anchor="end" fill="#4a6890" font-size="9.5" letter-spacing="0.3">4 REPOS</text>
+</g>
+<g class="lang-row">
+<text x="48" y="311.0" fill="#0b1f3a" font-size="11" letter-spacing="0.4">Blade</text>
+<rect x="196.0" y="301.0" width="560.0" height="12" fill="none" stroke="#1d5fbf" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="196.0" y="301.0" width="124.44" height="12" fill="#f7523f" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="0.8"/>
+<text x="836" y="311.0" text-anchor="end" fill="#4a6890" font-size="9.5" letter-spacing="0.3">2 REPOS</text>
+</g>
+<g class="lang-row">
+<text x="48" y="341.0" fill="#0b1f3a" font-size="11" letter-spacing="0.4">Rust</text>
+<rect x="196.0" y="331.0" width="560.0" height="12" fill="none" stroke="#1d5fbf" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="196.0" y="331.0" width="124.44" height="12" fill="#dea584" stroke="#1d5fbf" stroke-opacity="0.35" stroke-width="0.8"/>
+<text x="836" y="341.0" text-anchor="end" fill="#4a6890" font-size="9.5" letter-spacing="0.3">2 REPOS</text>
+</g>
+<rect x="28" y="376.0" width="824" height="112.0" rx="2" fill="#ffffff" stroke="#1d5fbf" stroke-opacity="0.5" stroke-width="1"/>
+<text x="48" y="400.0" fill="#4a6890" font-size="9.5" letter-spacing="1.2">TOOLING / CORE STACK</text>
+<text x="836" y="400.0" text-anchor="end" fill="#4a6890" font-size="9" letter-spacing="0.8">16 TOOLS</text>
+<rect x="48.00" y="414.0" width="91.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="93.50" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">TypeScript</text>
+<rect x="147.00" y="414.0" width="71.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="182.50" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Laravel</text>
+<rect x="226.00" y="414.0" width="57.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="254.50" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">React</text>
+<rect x="291.00" y="414.0" width="71.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="326.50" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Node.js</text>
+<rect x="370.00" y="414.0" width="64.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="402.00" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Django</text>
+<rect x="442.00" y="414.0" width="105.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="494.50" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Tailwind CSS</text>
+<rect x="555.00" y="414.0" width="50.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="580.00" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Vite</text>
+<rect x="613.00" y="414.0" width="91.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="658.50" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">PostgreSQL</text>
+<rect x="712.00" y="414.0" width="57.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="740.50" y="431.0" text-anchor="middle" fill="#0b1f3a" font-size="11">MySQL</text>
+<rect x="48.00" y="448.0" width="64.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="80.00" y="465.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Docker</text>
+<rect x="120.00" y="448.0" width="119.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="179.50" y="465.0" text-anchor="middle" fill="#0b1f3a" font-size="11">GitHub Actions</text>
+<rect x="247.00" y="448.0" width="91.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="292.50" y="465.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Playwright</text>
+<rect x="346.00" y="448.0" width="64.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="378.00" y="465.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Vitest</text>
+<rect x="418.00" y="448.0" width="57.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="446.50" y="465.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Linux</text>
+<rect x="483.00" y="448.0" width="71.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="518.50" y="465.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Proxmox</text>
+<rect x="562.00" y="448.0" width="85.00" height="26" rx="13" ry="13" fill="#f3f8ff" stroke="#1d5fbf" stroke-opacity="0.6" stroke-width="1"/>
+<text x="604.50" y="465.0" text-anchor="middle" fill="#0b1f3a" font-size="11">Tailscale</text>
+</svg>
