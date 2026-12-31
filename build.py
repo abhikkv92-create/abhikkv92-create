@@ -235,15 +235,6 @@ def _open_svg(height, theme):
             'font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, '
             '\'Liberation Mono\', \'Courier New\', monospace">'
         ),
-        "<style>",
-        ".tile, .lang-row { animation: fade-in 480ms ease-out both; }",
-        ".bar { transform-box: fill-box; transform-origin: 50% 100%; "
-        "animation: grow-up 680ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }",
-        "@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }",
-        "@keyframes grow-up { from { transform: scaleY(0.001); } to { transform: scaleY(1); } }",
-        "@media (prefers-reduced-motion: reduce) { "
-        ".tile, .lang-row, .bar { animation: none !important; } }",
-        "</style>",
         "<defs>",
         (
             f'<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">'
@@ -321,7 +312,7 @@ def build_dashboard(stats, theme_name):
     for i, (label, value, suffix) in enumerate(specs):
         x = left + i * (tile_w + gap)
         fs = 22 if len(value) <= 6 else (19 if len(value) <= 7 else 15.5)
-        parts.append(f'<g class="tile" style="animation-delay:{i * 30}ms">')
+        parts.append(f'<g class="tile">')
         parts.append(
             f'<rect x="{x:.2f}" y="{tile_y:.1f}" width="{tile_w:.2f}" height="{tile_h:.1f}" '
             f'rx="2" fill="{t["card"]}" stroke="{t["line"]}" stroke-opacity="0.5" stroke-width="1"/>'
@@ -396,7 +387,7 @@ def build_dashboard(stats, theme_name):
         by = baseline - bh
         if bh > 0:
             parts.append(
-                f'<rect class="bar" style="animation-delay:{100 + i * 28}ms" '
+                f'<rect class="bar" '
                 f'x="{bx:.2f}" y="{by:.2f}" width="{bar_w:.2f}" height="{bh:.2f}" '
                 f'fill="{t["bar"]}" stroke="{t["line"]}" stroke-opacity="0.35" stroke-width="0.8"/>'
             )
@@ -475,7 +466,7 @@ def build_stack(stats, theme_name):
             bar_len = bar_max * count / max_count
             if count > 0 and bar_len < 4.0:
                 bar_len = 4.0
-            parts.append(f'<g class="lang-row" style="animation-delay:{i * 30}ms">')
+            parts.append(f'<g class="lang-row">')
             parts.append(
                 f'<text x="48" y="{cy + 4:.1f}" fill="{t["text"]}" font-size="11" '
                 f'letter-spacing="0.4">{xml_escape(lang["name"])}</text>'
